@@ -1,0 +1,5 @@
+name: niklaskanthak/typo3training
+label: TYPO3Training
+dependencies:
+  - typo3/fluid-styled-content
+  - georgringer/news

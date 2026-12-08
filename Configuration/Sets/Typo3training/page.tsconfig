@@ -1,0 +1,2 @@
+@import 'EXT:typo3training/Configuration/TsConfig/BackendLayouts.tsconfig'
+@import 'EXT:typo3training/Configuration/TsConfig/ContentElement/Bookquote.tsconfig'
