@@ -8,11 +8,11 @@ $EM_CONF[$_EXTKEY] = [
     'author_email' => 'niklas.kanthak@online.de',
     'state' => 'stable',
     'clearCacheOnLoad' => 0,
-    'version' => '1.0.5',
+    'version' => '1.0.6',
     'constraints' => [
         'depends' => [
-            'typo3' => '12.0.0-13.9.99',
-            'news' => '11.0.0-13.9.99',
+            'typo3' => '13.0.0-14.9.99',
+            'news' => '12.0.0-14.9.99',
         ],
         'conflicts' => [],
         'suggests' => [],
